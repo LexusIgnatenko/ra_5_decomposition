@@ -1,0 +1,45 @@
+{
+  "name": "ra_5_decomposition",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --fix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LexusIgnatenko/ra_5_decomposition.git"
+  },
+  "homepage": "https://LexusIgnatenko.github.io/ra_5_decomposition",
+  "author": "LexusIgnatenko",
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.33.0",
+    "@stylistic/eslint-plugin": "^5.3.1",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.0",
+    "eslint": "^9.33.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.3.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.39.1",
+    "vite": "^7.1.2"
+  },
+  "description": "[![Build status](https://ci.appveyor.com/api/projects/status/jnxqgjjgutg3agvt?svg=true)](https://ci.appveyor.com/project/LexusIgnatenko/ra-5-decomposition)",
+  "main": "eslint.config.js",
+  "keywords": [],
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LexusIgnatenko/ra_5_decomposition/issues"
+  }
+}
